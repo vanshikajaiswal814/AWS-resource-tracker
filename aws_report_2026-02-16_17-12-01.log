@@ -1,0 +1,13 @@
+AWS Resource Report - Mon Feb 16 17:12:01 UTC 2026
+------------------------------------
+Print list of s3 buckets
+Print list of EC2 Instances
+"i-0ac564e39136935d3"
+Print list of AWS-Lambda Functions
+{
+    "Functions": []
+}
+Print list of IAM Users
+{
+    "Users": []
+}
